@@ -1,0 +1,62 @@
+{
+  "register": {
+    "method": "POST",
+    "url": "/api/register",
+    "body_farmer": {
+      "role": "farmer",
+      "email": "farmer@example.com",
+      "phone": "9876543210",
+      "password": "password123",
+      "address": "123 Village St, India",
+      "farmerId": "F101",
+      "farmerName": "Ankit Kumar"
+    },
+    "body_seller": {
+      "role": "seller",
+      "email": "shop@example.com",
+      "phone": "8888888888",
+      "password": "password123",
+      "address": "456 Market Road, India",
+      "sellerId": "S202",
+      "shopName": "Agro Supplies",
+      "ownerName": "Rajesh Kumar",
+      "aadharNumber": "1234 5678 9012",
+      "licenseNo": "LIC-9876"
+    }
+  },
+  "login_email": {
+    "method": "POST",
+    "url": "/api/login/email",
+    "body": {
+      "email": "farmer@example.com",
+      "password": "password123"
+    }
+  },
+  "login_id": {
+    "method": "POST",
+    "url": "/api/login/id",
+    "body_farmer": {
+      "id": "F101",
+      "password": "password123"
+    },
+    "body_seller": {
+      "id": "S202",
+      "password": "password123"
+    }
+  },
+  "login_phone_send_otp": {
+    "method": "POST",
+    "url": "/api/login/phone/send-otp",
+    "body": {
+      "phone": "9876543210"
+    }
+  },
+  "login_phone_verify_otp": {
+    "method": "POST",
+    "url": "/api/login/phone/verify-otp",
+    "body": {
+      "phone": "9876543210",
+      "otp": "123456"
+    }
+  }
+}
